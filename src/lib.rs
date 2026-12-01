@@ -613,6 +613,7 @@ impl BookmarkCommands for Ed<'_> {
             Ok(AfterPrompt::Done)
         })
         .candidates(self.bookmark_candidates())
+        .category(Category::Bookmarks)
         .initial_input(default);
         self.prompt(prompt)
     }

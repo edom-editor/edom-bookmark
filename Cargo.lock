@@ -161,7 +161,7 @@ dependencies = [
 [[package]]
 name = "edom-api"
 version = "0.35.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-core",
 ]
@@ -187,7 +187,7 @@ dependencies = [
 [[package]]
 name = "edom-core"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-protocol",
  "edom-syntax",
@@ -206,7 +206,7 @@ dependencies = [
 [[package]]
 name = "edom-dist"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-api",
  "edom-core",
@@ -216,7 +216,7 @@ dependencies = [
 [[package]]
 name = "edom-example-config"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-core",
  "edom-dist",
@@ -225,12 +225,12 @@ dependencies = [
 [[package]]
 name = "edom-protocol"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 
 [[package]]
 name = "edom-remote-control"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-api",
 ]
@@ -238,7 +238,7 @@ dependencies = [
 [[package]]
 name = "edom-syntax"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "codebook-tree-sitter-latex",
  "codebook-tree-sitter-typst",
@@ -271,7 +271,7 @@ dependencies = [
 [[package]]
 name = "edom-terminal"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "rustix",
 ]
@@ -279,7 +279,7 @@ dependencies = [
 [[package]]
 name = "edom-test-support"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-core",
 ]
