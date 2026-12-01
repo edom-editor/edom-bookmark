@@ -1,0 +1,50 @@
+[package]
+name = "edom-bookmark"
+description = "The bookmarks package: bookmark.el's bookmarks of pages and files, imports, exports and the floccus sync, over the package API"
+version = "0.1.0"
+edition = "2021"
+license = "0BSD"
+readme = "README.md"
+publish = false
+# One test binary for all of tests/ (tests/all.rs, decision 0153).
+autotests = false
+
+[dependencies]
+# The package API, not the core (decision 0039; packages/api/tests/facade.rs).
+edom-api = { git = "https://github.com/edom-editor/edom", branch = "main" }
+edom-protocol = { git = "https://github.com/edom-editor/edom", branch = "main" }
+# The rest are already in the build: through the core, Stylo, fontique and ureq.
+serde_json = { version = "1", features = ["preserve_order"] }
+url = "2.5"
+ring = "0.17"
+# XBEL, the bookmark file floccus keeps on a WebDAV server (src/sync, WV-0055).
+# Read-only, no DTD, no external entities. Already in the build through fontique.
+roxmltree = "0.21"
+# Base64 for floccus's encrypted bookmark file. Already in the build through ureq.
+base64 = "0.22"
+# AES-256-GCM with floccus's 16-byte IV, which ring's AEAD (12-byte nonces only) cannot
+# take. RustCrypto, pure Rust; only the bookmark sync uses it (WV-0055).
+aes-gcm = { version = "0.10", default-features = false, features = ["aes", "alloc"] }
+
+[dev-dependencies]
+# What the tests share (decision 0153).
+edom-test-support = { git = "https://github.com/edom-editor/edom", branch = "main", features = ["editor"] }
+# An example init file's keys, bound from Rust (decision 0127).
+edom-example-config = { git = "https://github.com/edom-editor/edom", branch = "main" }
+# Tests drive the whole editor, so they may use the core directly.
+edom-core = { git = "https://github.com/edom-editor/edom", branch = "main" }
+# The core's own packages, to make an editor with this one (decision 0182).
+edom-dist = { git = "https://github.com/edom-editor/edom", branch = "main" }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[[test]]
+name = "all"
+path = "tests/all.rs"
+
+# A repository of its own (edom decision 0182), not a member of another workspace.
+[workspace]

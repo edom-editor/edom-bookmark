@@ -1,0 +1,5 @@
+;; edom's bookmarks (decision 0024). Written by edom.
+(edom-bookmarks (version 3)
+  (bookmark (name "notes") (file "/home/me/proj/notes.md") (line 3))
+  (bookmark (name "private") (url "https://p.test/") (private))
+  (bookmark (name "a page") (url "https://a.test/x?y=\"1\"") (title "A λ 🦀")))
